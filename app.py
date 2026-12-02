@@ -90,7 +90,7 @@ def rental_comparison(
     Compare similar rental properties and estimate average rent.
     """
 
-    df = pd.read_csv("House_Rent_Dataset.csv")
+    df = pd.read_csv("House_Rent_Dataset_Cleaned.csv")
     # Strict Comparison 
     filtered = df[
         (df["City"] == city) &
