@@ -174,7 +174,7 @@ st.write("Enter property details to estimate the monthly rent.")
 # User Inputs
 # Load Dataset for Dropdowns
 # -----------------------------
-df = pd.read_csv("House_Rent_Dataset.csv")
+df = pd.read_csv("House_Rent_Dataset_Cleaned.csv")
 
 st.subheader("🏠 Enter Property Details")
 # City Dropdown
